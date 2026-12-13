@@ -1,0 +1,28 @@
+05:52:16.660  build: 2.3.2+50 (2ffa19d)
+05:52:16.661  locate-cli: using configured paths for codex
+05:52:16.773  startup: opened the chat
+05:52:17.545  auth: checking (accounts=https://ai.frigga.cloud identity=https://auth.frigga.cloud/api/v1/identity)
+05:52:18.308  discovery: search stopped early — read 4000 directories. Narrow code0.repoScanRoots or lower code0.repoScanDepth.
+05:52:18.348  discovery: 13 local repositories (13 with a remote) in 893ms
+05:52:18.476  auth: session renewed
+05:52:18.616  auth: authenticated
+05:52:18.617  discovery: cache cleared (user refreshed the files view)
+05:52:18.655  index: keeping 1 repository in step with the team's graph
+05:52:18.751  update: none — Up to date, or waiting on the Marketplace.
+05:52:19.003  identity: signed in; organisation tier free
+05:52:19.466  discovery: search stopped early — read 4000 directories. Narrow code0.repoScanRoots or lower code0.repoScanDepth.
+05:52:19.480  discovery: 13 local repositories (13 with a remote) in 655ms
+05:52:20.118  discovery: cache cleared (a repository was added to Code Zero)
+05:52:20.514  discovery: search stopped early — read 4000 directories. Narrow code0.repoScanRoots or lower code0.repoScanDepth.
+05:52:20.516  discovery: 13 local repositories (13 with a remote) in 256ms
+05:52:22.830  probe: 17 commands, 1 MCP servers in 3994ms
+05:54:17.670  discovery: search stopped early — read 4000 directories. Narrow code0.repoScanRoots or lower code0.repoScanDepth.
+05:54:17.671  discovery: 13 local repositories (13 with a remote) in 161ms
+05:54:17.736  openrouter: code0-mcp: Vör answered in 268 ms with no tools: Your account does not have access to Vör, so CodeZero cannot show production data (errors, logs, deploys, cloud resources). An administrator can grant Vör access to your account.
+05:55:28.713  code0 telemetry: recorded turn t1797141256189_0
+05:55:31.068  code0 telemetry: sent 1 turn(s)
+05:57:17.263  discovery: search stopped early — read 4000 directories. Narrow code0.repoScanRoots or lower code0.repoScanDepth.
+05:57:17.265  discovery: 13 local repositories (13 with a remote) in 176ms
+06:00:09.811  allowance: could not be read (Could not reach code0-backend (fetch failed).) — not blocking
+06:00:11.850  index C:\Users\uditj\OneDrive\Desktop\Frigga_Code0_QA_Assignment\Test_Repository\flask: Could not reach code0-backend (fetch failed).
+06:00:11.850  index C:\Users\uditj\OneDrive\Desktop\Frigga_Code0_QA_Assignment\Test_Repository\flask: Will retry: Could not reach code0-backend (fetch failed).

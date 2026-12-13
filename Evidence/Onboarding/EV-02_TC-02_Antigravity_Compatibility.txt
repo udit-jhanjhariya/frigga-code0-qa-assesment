@@ -1,0 +1,29 @@
+﻿Timestamp: 2026-12-13 11:32:33 +05:30
+--- Antigravity product.json ---
+{
+    "nameShort":  "Antigravity IDE",
+    "ideVersion":  "2.10.0",
+    "version":  "1.107.0",
+    "commit":  "e712547946e22d9e25f4b8d2c262da5f6862ac8b",
+    "extensionsGallery":  {
+                              "serviceUrl":  "https://open-vsx.org/vscode/gallery",
+                              "itemUrl":  "https://open-vsx.org/vscode/item"
+                          }
+}
+--- Open VSX Check ---
+HTTP Error: The remote server returned an error: (404) Not Found.
+--- CLI Install Attempt ---
+ExitCode: 1
+antigravity-ide.cmd : [createInstance] extensionManagementService depends on antigravityAnalytics which is NOT 
+registered.
+At line:1 char:864
++ ... ; $cliOut = & "$env:LOCALAPPDATA\Programs\Antigravity IDE\bin\antigra ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([createInstance...NOT registered.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Installing extensions...
+Extension 'frigga.code0' not found.
+Make sure you use the full extension ID, including the publisher, e.g.: ms-dotnettools.csharp
+Failed Installing Extensions: frigga.code0
+
